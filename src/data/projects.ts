@@ -2,7 +2,8 @@ export type ProjectVisual =
   | "documentation"
   | "micromouse"
   | "birds"
-  | "telemetry";
+  | "telemetry"
+  | "crianex";
 
 export type Project = {
   id: string;
@@ -22,40 +23,15 @@ export type Project = {
 
 export const projects: Project[] = [
   {
-    id: "documentacao-tecnica",
-    index: "01",
-    title: "Plataforma de documentação técnica",
-    category: "Produto & Engenharia",
-    categoryKey: "software",
-    description:
-      "Um conceito de plataforma para analisar repositórios e tornar a documentação mais fácil de criar, organizar e manter.",
-    details:
-      "A proposta reúne recomendações de documentação, editor Markdown, templates, colaboração e versionamento em um fluxo integrado.",
-    status: "Conceito em evolução",
-    technologies: [
-      "React",
-      "TypeScript",
-      "Next.js",
-      "NestJS",
-      "Prisma",
-      "PostgreSQL",
-      "Supabase",
-      "Markdown",
-      "APIs",
-    ],
-    visual: "documentation",
-    featured: true,
-  },
-  {
     id: "micromouse",
     index: "02",
     title: "Micromouse — navegação e controle",
     category: "Sistemas embarcados",
     categoryKey: "embedded",
     description:
-      "Software que conecta uma interface web ao robô para configurar labirintos e apoiar sua navegação.",
+      "Interface web para configurar labirintos e apoiar a navegação de um robô autônomo.",
     details:
-      "O projeto explora comunicação com o dispositivo, definição das dimensões e passagens do labirinto e algoritmos como Flood Fill, integrando interface, lógica e hardware.",
+      "Em equipe, trabalho na integração entre interface, lógica de navegação e hardware. O projeto modela dimensões e passagens do labirinto, comunicação com o dispositivo e o algoritmo Flood Fill, exigindo testes e ajustes a partir do comportamento do robô.",
     status: "Em desenvolvimento",
     technologies: [
       "React",
@@ -66,6 +42,7 @@ export const projects: Project[] = [
       "Dispositivos",
     ],
     visual: "micromouse",
+    demo: "https://fcte-pi1.github.io/2026_1_PI1_Grupo01_Hilmer/",
   },
   {
     id: "classificacao-aves",
@@ -74,9 +51,9 @@ export const projects: Project[] = [
     category: "Inteligência artificial",
     categoryKey: "ai",
     description:
-      "Experimento de visão computacional para classificar múltiplas classes de aves e estudar decisões de modelagem.",
+      "Estudo de visão computacional para classificar espécies de aves e comparar estratégias de modelagem.",
     details:
-      "Inclui experimentação com CNNs e arquiteturas do tipo ResNet, aumento de dados, regularização, normalização e avaliação de desempenho.",
+      "Treinei e avaliei CNNs e arquiteturas ResNet, experimentando aumento de dados, regularização e normalização para entender seus efeitos sobre desempenho e generalização.",
     status: "Estudo experimental",
     technologies: [
       "Python",
@@ -87,25 +64,34 @@ export const projects: Project[] = [
       "Computer Vision",
     ],
     visual: "birds",
+    github: "https://github.com/HugoFreitass/Classificador-de-especies-de-passaros",
   },
   {
-    id: "telemetria-micromouse",
-    index: "04",
-    title: "Telemetria para Micromouse",
-    category: "Dados & Sistemas",
-    categoryKey: "data",
+    id: "crianex",
+    index: "01",
+    title: "Crianex",
+    category: "Engenharia de Software",
+    categoryKey: "software",
     description:
-      "Uma interface para aproximar controle, monitoramento de dados e sistemas embarcados.",
+      "Plataforma bilíngue que reúne vitrine pública e operação interna, conectando SSR e SEO a CRM, tickets, métricas e faturamento.",
     details:
-      "O espaço está preparado para apresentar visualização de dados, comunicação entre sistemas e uma interface de controle em tempo real ou próximo disso.",
-    status: "Conceito",
+      "Como Chief Programmer, com atuação em liderança técnica e backend, contribuo em equipe no levantamento de requisitos, casos de uso e rastreabilidade, além da implementação full-stack. O projeto conecta necessidades reais do cliente a decisões de segurança, LGPD, testes e evolução da arquitetura.",
+    status: "Em desenvolvimento",
     technologies: [
-      "Visualização de dados",
-      "Web",
-      "Telemetria",
-      "Sistemas embarcados",
+      "SvelteKit",
+      "TypeScript",
+      "Express.js",
+      "PostgreSQL",
+      "Supabase",
+      "SSR",
+      "RLS",
+      "OWASP Top 10",
+      "LGPD",
     ],
-    visual: "telemetry",
+    visual: "crianex",
+    featured: true,
+    github: "https://github.com/mdsreq-fga-unb/REQ-2026.1-T02-Crianex-",
+    demo: "https://crianex.onrender.com/",
   },
 ];
 
@@ -115,34 +101,4 @@ export const projectFilters = [
   { key: "embedded", label: "Embarcados" },
   { key: "ai", label: "IA" },
   { key: "data", label: "Dados" },
-] as const;
-
-export const futureProjects = [
-  {
-    index: "05",
-    title: "Próximo experimento",
-    status: "Em exploração",
-    description:
-      "Uma ideia reservada para ser investigada, testada e documentada.",
-  },
-  {
-    index: "06",
-    title: "Projeto em construção",
-    status: "Em desenvolvimento",
-    description:
-      "Novos aprendizados e decisões aparecerão aqui quando estiverem prontos para ser compartilhados.",
-  },
-  {
-    index: "07",
-    title: "Pesquisa aplicada",
-    status: "Planejado",
-    description:
-      "Um futuro estudo na interseção entre software, dados e inteligência artificial.",
-  },
-  {
-    index: "08",
-    title: "Novo projeto em breve",
-    status: "Em breve",
-    description: "O portfólio continua crescendo junto com a minha jornada.",
-  },
 ] as const;

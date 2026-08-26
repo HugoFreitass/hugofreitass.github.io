@@ -1,3 +1,4 @@
+import Image from "next/image";
 import type { ProjectVisual as ProjectVisualType } from "@/data/projects";
 
 type ProjectVisualProps = {
@@ -143,6 +144,20 @@ function TelemetryVisual() {
   );
 }
 
+function CrianexVisual() {
+  return (
+    <div className="visual-crianex" aria-hidden="true">
+      <Image
+        src="/images/crianex-home.png"
+        alt=""
+        width={1902}
+        height={959}
+        sizes="(max-width: 58rem) 100vw, 58vw"
+      />
+    </div>
+  );
+}
+
 export function ProjectVisual({ type, title }: ProjectVisualProps) {
   return (
     <div className={`project-visual project-visual--${type}`} role="img" aria-label={`Representação visual do projeto ${title}`}>
@@ -150,6 +165,7 @@ export function ProjectVisual({ type, title }: ProjectVisualProps) {
       {type === "micromouse" ? <MicromouseVisual /> : null}
       {type === "birds" ? <BirdsVisual /> : null}
       {type === "telemetry" ? <TelemetryVisual /> : null}
+      {type === "crianex" ? <CrianexVisual /> : null}
     </div>
   );
 }

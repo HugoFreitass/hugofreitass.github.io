@@ -9,12 +9,12 @@ export function Exploring() {
         <Reveal className="exploring-intro">
           <div className="exploring-intro__eyebrow">
             <ScanSearch aria-hidden="true" />
-            <span>EM ESTUDO / AGORA</span>
+            <span>APRENDIZADO CONTÍNUO / AGORA</span>
           </div>
-          <h2 id="exploring-title">O que estou explorando.</h2>
+          <h2 id="exploring-title">Fundamentos que estou aprofundando.</h2>
           <p>
-            Minha curiosidade atual está voltada a como modelos percebem dados,
-            como sistemas evoluem e como software conversa com infraestrutura e hardware.
+            Estudo além das ferramentas: quero entender os fundamentos que tornam
+            sistemas confiáveis, eficientes e preparados para crescer.
           </p>
         </Reveal>
 

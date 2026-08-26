@@ -10,12 +10,17 @@ export const metadata: Metadata = {
   authors: [{ name: portfolioConfig.name }],
   creator: portfolioConfig.name,
   keywords: [
+    "Estágio em Engenharia de Software",
     "Engenharia de Software",
-    "Desenvolvimento Web",
+    "Desenvolvimento Full-stack",
+    "Desenvolvimento Backend",
     "Inteligência Artificial",
     "Machine Learning",
     "React",
     "Next.js",
+    "TypeScript",
+    "Node.js",
+    "PostgreSQL",
     "Universidade de Brasília",
   ],
   openGraph: {

@@ -4,17 +4,15 @@ export const portfolioConfig = {
   role: "Estudante de Engenharia de Software",
   university: "Universidade de Brasília",
   universityShort: "UnB",
-  availability: "Em busca de uma oportunidade de estágio",
+  availability: "Disponível para estágio em Engenharia de Software",
   description:
-    "Estudante de Engenharia de Software na UnB, explorando desenvolvimento web, sistemas e inteligência artificial para transformar problemas complexos em soluções claras, úteis e bem construídas.",
+    "Estudante de Engenharia de Software na UnB com experiência prática em desenvolvimento full-stack, requisitos e inteligência artificial, transformando problemas reais em produtos confiáveis e fáceis de evoluir.",
   siteUrl: "https://hugofreitass.github.io/portfolio-2026",
   links: {
     github: "https://github.com/HugoFreitass",
-    // Preencha somente com informações confirmadas antes da publicação.
-    linkedin: "",
-    email: "",
-    // Exemplo para um PDF em public/: `${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}/curriculo.pdf`
-    resume: "",
+    linkedin: "https://www.linkedin.com/in/hugo-freitas-silva-7b9874240",
+    email: "hugofreitass084@gmail.com",
+    resume: `${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}/curriculo-hugo-freitas.pdf`,
   },
 } as const;
 
@@ -23,8 +21,6 @@ export const navigation = [
   { label: "Projetos", href: "#projetos" },
   { label: "Sobre", href: "#sobre" },
   { label: "Experiência", href: "#experiencia" },
-  { label: "Tecnologias", href: "#tecnologias" },
-  { label: "Jornada", href: "#jornada" },
   { label: "Contato", href: "#contato" },
 ] as const;
 

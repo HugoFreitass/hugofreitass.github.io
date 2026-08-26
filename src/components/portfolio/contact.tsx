@@ -5,27 +5,36 @@ import { portfolioConfig } from "@/config/portfolio.config";
 
 export function Contact() {
   const { links } = portfolioConfig;
+  const emailComposeUrl = links.email
+    ? `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(links.email)}`
+    : "";
 
   return (
     <section id="contato" className="section contact-section" data-section aria-labelledby="contact-title">
       <div className="page-shell">
         <Reveal className="contact-heading">
           <div className="section-signature" aria-hidden="true">
-            <span>07</span>
+            <span>05</span>
             <span>Contato</span>
             <span className="section-signature__line" />
           </div>
-          <p>UMA CONVERSA PODE SER O PRIMEIRO PASSO</p>
-          <h2 id="contact-title">Vamos construir algo interessante?</h2>
+          <p>ABERTO A NOVOS DESAFIOS</p>
+          <h2 id="contact-title">Vamos conversar sobre o próximo desafio?</h2>
           <span>
-            Estou buscando uma oportunidade de estágio em que possa aprender rápido,
-            colaborar de verdade e contribuir com software que tenha impacto real.
+            Busco estágio em Engenharia de Software para aplicar minha base em
+            desenvolvimento full-stack, aprender com um time experiente e contribuir
+            para produtos confiáveis, úteis e preparados para evoluir.
           </span>
         </Reveal>
 
         <Reveal className="contact-actions" delay={0.08}>
           {links.email ? (
-            <a className="contact-link contact-link--primary" href={`mailto:${links.email}`}>
+            <a
+              className="contact-link contact-link--primary"
+              href={emailComposeUrl}
+              target="_blank"
+              rel="noreferrer"
+            >
               <span><Mail aria-hidden="true" /> Enviar e-mail</span>
               <ArrowUpRight aria-hidden="true" />
             </a>

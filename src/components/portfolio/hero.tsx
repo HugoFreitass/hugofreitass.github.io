@@ -2,6 +2,7 @@
 
 import { motion, useReducedMotion } from "framer-motion";
 import { ArrowDown, ArrowRight, ArrowUpRight } from "lucide-react";
+import Image from "next/image";
 import { GitHubIcon } from "@/components/ui/brand-icons";
 import { portfolioConfig } from "@/config/portfolio.config";
 
@@ -23,6 +24,15 @@ function RouteVisual() {
         </span>
       </div>
       <div className="route-visual__canvas">
+        <Image
+          className="route-visual__avatar"
+          src="/images/hugo-avatar.png"
+          alt=""
+          width={1199}
+          height={1285}
+          preload
+          sizes="(max-width: 58rem) 90vw, 34rem"
+        />
         <svg viewBox="0 0 520 500" fill="none" focusable="false">
           <g className="maze-grid">
             <path d="M28 28H492V472H28V28Z" />
@@ -103,15 +113,16 @@ export function Hero() {
           </motion.div>
 
           <motion.h1 id="hero-title" className="hero__title" {...reveal(0.12)}>
-            Construo para <span>entender.</span>
+            Transformo problemas em <span>software útil.</span>
             <br />
-            Aprendo para construir <em>melhor.</em>
+            Aprendo rápido para entregar <em>melhor.</em>
           </motion.h1>
 
           <motion.p className="hero__description" {...reveal(0.2)}>
             Sou Hugo Freitas Silva, estudante de Engenharia de Software na UnB.
-            Exploro web, sistemas e inteligência artificial para transformar
-            problemas complexos em soluções bem construídas.
+            Construo aplicações full-stack e exploro inteligência artificial,
+            conectando requisitos, código e experiência do usuário para resolver
+            problemas reais em equipe.
           </motion.p>
 
           <motion.div className="hero__availability" {...reveal(0.27)}>
@@ -151,7 +162,7 @@ export function Hero() {
       </div>
 
       <a className="hero__scroll" href="#projetos">
-        <span>Explore minha jornada</span>
+        <span>Conheça meu trabalho</span>
         <ArrowDown aria-hidden="true" />
       </a>
     </section>

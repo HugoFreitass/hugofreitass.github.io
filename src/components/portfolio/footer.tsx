@@ -10,7 +10,7 @@ export function Footer() {
           <p>
             Projetado e desenvolvido por {portfolioConfig.name}.
             <br />
-            <small>Construído com curiosidade, código e atenção aos detalhes.</small>
+            <small>Construído para apresentar decisões, aprendizados e entregas reais.</small>
           </p>
         </div>
         <div className="footer__meta">

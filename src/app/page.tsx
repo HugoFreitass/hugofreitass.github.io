@@ -4,11 +4,9 @@ import { Experience } from "@/components/portfolio/experience";
 import { Exploring } from "@/components/portfolio/exploring";
 import { Footer } from "@/components/portfolio/footer";
 import { Hero } from "@/components/portfolio/hero";
-import { Journey } from "@/components/portfolio/journey";
 import { Navbar } from "@/components/portfolio/navbar";
 import { ProductMindset } from "@/components/portfolio/product-mindset";
 import { Projects } from "@/components/portfolio/projects";
-import { Technologies } from "@/components/portfolio/technologies";
 
 export default function Home() {
   return (
@@ -22,9 +20,7 @@ export default function Home() {
         <Projects />
         <About />
         <Experience />
-        <Technologies />
         <Exploring />
-        <Journey />
         <ProductMindset />
         <Contact />
       </main>
