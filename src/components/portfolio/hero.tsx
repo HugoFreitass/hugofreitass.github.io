@@ -113,9 +113,9 @@ export function Hero() {
           </motion.div>
 
           <motion.h1 id="hero-title" className="hero__title" {...reveal(0.12)}>
-            Transformo problemas em <span>software útil.</span>
+            Construo para <span>entender.</span>
             <br />
-            Aprendo rápido para entregar <em>melhor.</em>
+            Aprendo para construir <em>melhor.</em>
           </motion.h1>
 
           <motion.p className="hero__description" {...reveal(0.2)}>

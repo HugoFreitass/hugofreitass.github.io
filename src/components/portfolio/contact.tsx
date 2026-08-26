@@ -19,7 +19,7 @@ export function Contact() {
             <span className="section-signature__line" />
           </div>
           <p>ABERTO A NOVOS DESAFIOS</p>
-          <h2 id="contact-title">Vamos conversar sobre o próximo desafio?</h2>
+          <h2 id="contact-title">Vamos construir algo interessante?</h2>
           <span>
             Busco estágio em Engenharia de Software para aplicar minha base em
             desenvolvimento full-stack, aprender com um time experiente e contribuir
