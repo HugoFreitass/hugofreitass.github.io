@@ -18,6 +18,7 @@ export const portfolioConfig = {
 
 export const navigation = [
   { label: "Início", href: "#inicio" },
+  { label: "Conquistas", href: "#conquistas" },
   { label: "Projetos", href: "#projetos" },
   { label: "Sobre", href: "#sobre" },
   { label: "Experiência", href: "#experiencia" },

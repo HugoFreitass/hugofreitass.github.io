@@ -1,4 +1,5 @@
 import { About } from "@/components/portfolio/about";
+import { Achievement } from "@/components/portfolio/achievement";
 import { Contact } from "@/components/portfolio/contact";
 import { Experience } from "@/components/portfolio/experience";
 import { Exploring } from "@/components/portfolio/exploring";
@@ -17,6 +18,7 @@ export default function Home() {
       <Navbar />
       <main id="conteudo">
         <Hero />
+        <Achievement />
         <Projects />
         <About />
         <Experience />
